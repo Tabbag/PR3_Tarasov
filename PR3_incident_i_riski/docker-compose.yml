@@ -1,0 +1,44 @@
+name: pr3
+
+x-service: &service
+  build:
+    context: .
+    dockerfile: stand/Dockerfile
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  gateway:
+    <<: *service
+    command: python gateway.py
+    environment:
+      SERVICE: gateway
+      TZ: ${TZ}
+      STUDENT: ${STUDENT:?сначала выполните python lab.py init}
+      GROUP: ${GROUP}
+      VCODE: ${VCODE}
+    ports:
+      - "127.0.0.1:${PORT}:8000"
+    networks: [public, front]
+
+  integrator:
+    <<: *service
+    command: python integrator.py
+    environment: {SERVICE: integrator, TZ: "${TZ}"}
+    volumes:
+      - ./work/adapters:/srv/adapters:ro
+      - ./work/inbox:/srv/inbox:ro
+    networks: [front, back]
+
+  core:
+    <<: *service
+    command: python core.py
+    environment: {SERVICE: core, TZ: "${TZ}"}
+    networks: [back]
+
+networks:
+  public:
+  front:
+    internal: true
+  back:
+    internal: true

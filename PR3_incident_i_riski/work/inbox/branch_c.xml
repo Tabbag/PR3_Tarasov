@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sales>
+  <sale date="20260428" no="C-910001"><good art="P027" amount="7" price="555.12"/></sale>
+  <sale date="20260403" no="C-910002"><good art="P011" amount="3" price="2351.65"/></sale>
+  <sale date="20260427" no="C-910003"><good art="P046" amount="12" price="349.52"/></sale>
+  <sale date="20260502" no="C-910004"><good art="P035" amount="3" price="2265.60"/></sale>
+  <sale date="20260516" no="C-910005"><good art="P048" amount="5" price="457.57"/></sale>
+  <sale date="20260513" no="C-910006"><good art="P001" amount="6" price="1830.74"/></sale>
+  <sale date="20260403" no="C-910007"><good art="P045" amount="11" price="2026.54"/></sale>
+  <sale date="20260515" no="C-910008"><good art="P034" amount="3" price="1111.52"/></sale>
+  <sale date="20260516" no="C-910009"><good art="P042" amount="3" price="1385.91"/></sale>
+  <sale date="20260511" no="C-910010"><good art="P003" amount="3" price="361.41"/></sale>
+  <sale date="20260504" no="C-910011"><good art="P022" amount="1" price="1097.23"/></sale>
+  <sale date="20260328" no="C-910012"><good art="P044" amount="8" price="1421.79"/></sale>
+  <sale date="20260430" no="C-910013"><good art="P007" amount="1" price="1184.83"/></sale>
+  <sale date="20260506" no="C-910014"><good art="P041" amount="11" price="1185.38"/></sale>
+  <sale date="20260525" no="C-910015"><good art="P010" amount="3" price="1481.13"/></sale>
+  <sale date="20260330" no="C-910016"><good art="P031" amount="9" price="564.19"/></sale>
+  <sale date="20260522" no="C-910017"><good art="P052" amount="12" price="913.98"/></sale>
+  <sale date="20260325" no="C-910018"><good art="P057" amount="2" price="486.58"/></sale>
+  <sale date="20260310" no="C-910019"><good art="P042" amount="8" price="2212.28"/></sale>
+  <sale date="нет даты" no="C-910020"><good art="P027" amount="8" price="749.25"/></sale>
+  <sale date="20260522" no="C-910021"><good art="P014" amount="2" price="2480.16"/></sale>
+  <sale date="20260311" no="C-910022"><good art="P016" amount="5" price="1628.96"/></sale>
+  <sale date="20260328" no="C-910023"><good art="P004" amount="4" price="1328.09"/></sale>
+  <sale date="20260416" no="C-910024"><good art="P025" amount="3" price="881.52"/></sale>
+  <sale date="20260501" no="C-910025"><good art="P026" amount="12" price="1510.36"/></sale>
+  <sale date="20260523" no="C-910026"><good art="P053" amount="3" price="1443.72"/></sale>
+  <sale date="20260408" no="C-910027"><good art="P055" amount="2" price="2152.23"/></sale>
+  <sale date="20260314" no="C-910028"><good art="P004" amount="8" price="1181.97"/></sale>
+  <sale date="20260501" no="C-910029"><good art="P033" amount="10" price="1284.76"/></sale>
+  <sale date="20260408" no="C-910030"><good art="P011" amount="8" price="1975.02"/></sale>
+  <sale date="20260315" no="C-910031"><good art="P035" amount="5" price="1393.58"/></sale>
+  <sale date="20260509" no="C-910032"><good art="P055" amount="9" price="982.40"/></sale>
+  <sale date="20260308" no="C-910033"><good art="P003" amount="11" price="256.32"/></sale>
+  <sale date="20260514" no="C-910034"><good art="P020" amount="много" price="32.20"/></sale>
+  <sale date="20260330" no="C-910035"><good art="P003" amount="12" price="2131.08"/></sale>
+  <sale date="20260318" no="C-910036"><good art="P035" amount="1" price="-249.31"/></sale>
+  <sale date="20260512" no="C-910037"><good art="P004" amount="9" price="1158.27"/></sale>
+  <sale date="20260326" no="C-910038"><good art="P009" amount="9" price="2392.84"/></sale>
+  <sale date="20260518" no="C-910039"><good art="P005" amount="9" price="483.89"/></sale>
+</sales>

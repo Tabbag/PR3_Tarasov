@@ -1,0 +1,374 @@
+{
+ "currency": "RUB-kopeck",
+ "sales": [
+  {
+   "closed_at": "2026-05-01T12:00:00",
+   "check": "B-910001",
+   "item": {
+    "code": "P046",
+    "count": 5
+   },
+   "price_kop": 25024
+  },
+  {
+   "closed_at": "2026-04-16T12:00:00",
+   "check": "B-910002",
+   "item": {
+    "code": "P029",
+    "count": 6
+   },
+   "price_kop": 65686
+  },
+  {
+   "closed_at": "2026-04-10T12:00:00",
+   "check": "B-910003",
+   "item": {
+    "code": "P060",
+    "count": 4
+   },
+   "price_kop": 18448
+  },
+  {
+   "closed_at": "2026-05-03T12:00:00",
+   "check": "B-910004",
+   "item": {
+    "code": "P008",
+    "count": 2
+   },
+   "price_kop": 190616
+  },
+  {
+   "closed_at": "2026-03-11T12:00:00",
+   "check": "B-910005",
+   "item": {
+    "code": "P047",
+    "count": 4
+   },
+   "price_kop": 67434
+  },
+  {
+   "closed_at": "2026-03-17T12:00:00",
+   "check": "B-910006",
+   "item": {
+    "code": "P040",
+    "count": 2
+   },
+   "price_kop": 198172
+  },
+  {
+   "closed_at": "2026-04-04T12:00:00",
+   "check": "B-910007",
+   "item": {
+    "code": "P011",
+    "count": 3
+   },
+   "price_kop": 191094
+  },
+  {
+   "closed_at": "2026-04-03T12:00:00",
+   "check": "B-910008",
+   "item": {
+    "code": "P060",
+    "count": 3
+   },
+   "price_kop": 200043
+  },
+  {
+   "closed_at": "2026-05-20T12:00:00",
+   "check": "B-910009",
+   "item": {
+    "code": "P033",
+    "count": 11
+   },
+   "price_kop": 60417
+  },
+  {
+   "closed_at": "2026-03-03T12:00:00",
+   "check": "B-910010",
+   "item": {
+    "code": "P028",
+    "count": 5
+   },
+   "price_kop": 119689
+  },
+  {
+   "closed_at": "2026-03-22T12:00:00",
+   "check": "B-910011",
+   "item": {
+    "code": "P044",
+    "count": 7
+   },
+   "price_kop": 54455
+  },
+  {
+   "closed_at": "2026-04-23T12:00:00",
+   "check": "B-910012",
+   "item": {
+    "code": "P050",
+    "count": 8
+   },
+   "price_kop": 248931
+  },
+  {
+   "closed_at": "2026-04-27T12:00:00",
+   "check": "B-910013",
+   "item": {
+    "code": "P015",
+    "count": 4
+   },
+   "price_kop": 86585
+  },
+  {
+   "closed_at": "2026-05-11T12:00:00",
+   "check": "B-910014",
+   "item": {
+    "code": "P016",
+    "count": 11
+   },
+   "price_kop": 196403
+  },
+  {
+   "closed_at": "2026-04-22T12:00:00",
+   "check": "B-910015",
+   "item": {
+    "code": "P037",
+    "count": 2
+   },
+   "price_kop": 187238
+  },
+  {
+   "closed_at": "2026-03-31T12:00:00",
+   "check": "B-910016",
+   "item": {
+    "code": "P048",
+    "count": 3
+   },
+   "price_kop": 259
+  },
+  {
+   "closed_at": "нет даты",
+   "check": "B-910017",
+   "item": {
+    "code": "P018",
+    "count": 9
+   },
+   "price_kop": 155697
+  },
+  {
+   "closed_at": "2026-05-24T12:00:00",
+   "check": "B-910018",
+   "item": {
+    "code": "P002",
+    "count": 9
+   },
+   "price_kop": 33263
+  },
+  {
+   "closed_at": "2026-03-17T12:00:00",
+   "check": "B-910019",
+   "item": {
+    "code": "P016",
+    "count": 9
+   },
+   "price_kop": 157072
+  },
+  {
+   "closed_at": "2026-04-28T12:00:00",
+   "check": "B-910020",
+   "item": {
+    "code": "P037",
+    "count": 1
+   },
+   "price_kop": 147536
+  },
+  {
+   "closed_at": "2026-04-07T12:00:00",
+   "check": "B-910021",
+   "item": {
+    "code": "P011",
+    "count": 7
+   },
+   "price_kop": 222317
+  },
+  {
+   "closed_at": "2026-03-28T12:00:00",
+   "check": "B-910022",
+   "item": {
+    "code": "P010",
+    "count": 10
+   },
+   "price_kop": 101885
+  },
+  {
+   "closed_at": "2026-04-13T12:00:00",
+   "check": "B-910023",
+   "item": {
+    "code": "P005",
+    "count": 12
+   },
+   "price_kop": 178813
+  },
+  {
+   "closed_at": "2026-03-15T12:00:00",
+   "check": "B-910024",
+   "item": {
+    "code": "P043",
+    "count": 3
+   },
+   "price_kop": 72432
+  },
+  {
+   "closed_at": "2026-04-29T12:00:00",
+   "check": "B-910025",
+   "item": {
+    "code": "P025",
+    "count": 12
+   },
+   "price_kop": 248506
+  },
+  {
+   "closed_at": "2026-04-02T12:00:00",
+   "check": "B-910026",
+   "item": {
+    "code": "P012",
+    "count": 1
+   },
+   "price_kop": 134030
+  },
+  {
+   "closed_at": "2026-05-01T12:00:00",
+   "check": "B-910027",
+   "item": {
+    "code": "P018",
+    "count": 10
+   },
+   "price_kop": 100448
+  },
+  {
+   "closed_at": "2026-03-07T12:00:00",
+   "check": "B-910028",
+   "item": {
+    "code": "P058",
+    "count": "много"
+   },
+   "price_kop": 200371
+  },
+  {
+   "closed_at": "2026-03-12T12:00:00",
+   "check": "B-910029",
+   "item": {
+    "code": "P017",
+    "count": 5
+   },
+   "price_kop": 159120
+  },
+  {
+   "closed_at": "2026-04-19T12:00:00",
+   "check": "B-910030",
+   "item": {
+    "code": "P014",
+    "count": 6
+   },
+   "price_kop": 117094
+  },
+  {
+   "closed_at": "2026-04-03T12:00:00",
+   "check": "B-910031",
+   "item": {
+    "code": "P054",
+    "count": 4
+   },
+   "price_kop": -139509
+  },
+  {
+   "closed_at": "2026-04-13T12:00:00",
+   "check": "B-910032",
+   "item": {
+    "code": "P034",
+    "count": 12
+   },
+   "price_kop": 32526
+  },
+  {
+   "closed_at": "2026-04-17T12:00:00",
+   "check": "B-910033",
+   "item": {
+    "code": "P013",
+    "count": 5
+   },
+   "price_kop": 203842
+  },
+  {
+   "closed_at": "2026-03-11T12:00:00",
+   "check": "B-910034",
+   "item": {
+    "code": "P052",
+    "count": 9
+   },
+   "price_kop": 43035
+  },
+  {
+   "closed_at": "2026-03-23T12:00:00",
+   "check": "B-910035",
+   "item": {
+    "code": "P012",
+    "count": 7
+   },
+   "price_kop": 56464
+  },
+  {
+   "closed_at": "2026-05-02T12:00:00",
+   "check": "B-910036",
+   "item": {
+    "code": "P014",
+    "count": 11
+   },
+   "price_kop": 71603
+  },
+  {
+   "closed_at": "2026-04-17T12:00:00",
+   "check": "B-910037",
+   "item": {
+    "code": "P041",
+    "count": 6
+   },
+   "price_kop": 31917
+  },
+  {
+   "closed_at": "2026-05-10T12:00:00",
+   "check": "B-910038",
+   "item": {
+    "code": "P046",
+    "count": 5
+   },
+   "price_kop": 9863
+  },
+  {
+   "closed_at": "2026-03-28T12:00:00",
+   "check": "B-910039",
+   "item": {
+    "code": "P055",
+    "count": 8
+   },
+   "price_kop": 235777
+  },
+  {
+   "closed_at": "2026-04-11T12:00:00",
+   "check": "B-910040",
+   "item": {
+    "code": "P045",
+    "count": 11
+   },
+   "price_kop": 210574
+  },
+  {
+   "closed_at": "2026-04-22T12:00:00",
+   "check": "B-910041",
+   "item": {
+    "code": "P025",
+    "count": 2
+   },
+   "price_kop": 201548
+  }
+ ]
+}
