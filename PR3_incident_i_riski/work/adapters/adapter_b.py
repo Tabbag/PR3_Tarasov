@@ -1,15 +1,42 @@
-"""Модуль адаптации филиала B. Приведите выгрузку work/inbox/branch_b.json к единому формату.
+import json
+from datetime import datetime
+from decimal import Decimal
 
-Единый формат записи (ровно эти поля и типы):
-  {"date": "ГГГГ-ММ-ДД", "receipt": str, "sku": str, "qty": int, "sum_kop": int, "branch": "b"}
-sum_kop - сумма строки (цена x количество) в копейках; без вычислений в float.
-Испорченная строка (неверная дата, нечисловое количество, отрицательная цена или сумма) не должна
-останавливать разбор: добавьте в errors строку с номером чека и причиной.
-"""
 FILE = "branch_b.json"
 
 
 def convert(text):
     records, errors = [], []
-    raise NotImplementedError("модуль адаптации B ещё не написан")
+
+    data = json.loads(text, parse_float=Decimal)
+
+    for row in data["sales"]:
+        receipt = row.get("check", "?")
+
+        try:
+            date = datetime.fromisoformat(
+                row["closed_at"]
+            ).date().isoformat()
+
+            qty = int(row["item"]["count"])
+            price = int(row["price_kop"])
+
+            if price < 0:
+                raise ValueError("Отрицательная цена")
+
+            if qty <= 0:
+                raise ValueError("Неверное количество")
+
+            records.append({
+                "date": date,
+                "receipt": receipt,
+                "sku": row["item"]["code"],
+                "qty": qty,
+                "sum_kop": price * qty,
+                "branch": "b"
+            })
+
+        except Exception as error:
+            errors.append(f"{receipt}: {error}")
+
     return records, errors
