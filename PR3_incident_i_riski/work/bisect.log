@@ -1,0 +1,18 @@
+git bisect start
+# status: waiting for both 'good' and 'bad' commits
+# bad: [bf2895f532fda1b61bbb498c6f1b4d078a153339] Отчёты: заголовки столбцов
+git bisect bad bf2895f532fda1b61bbb498c6f1b4d078a153339
+# status: waiting for 'good' commit(s), 'bad' commit known
+# good: [fa1435d6de4bd64d639daa99e70bdb27f2d6cfc2] Первая версия расчётов
+git bisect good fa1435d6de4bd64d639daa99e70bdb27f2d6cfc2
+# good: [eea09fbd1a122a9486374c88d4f6d1515f91d014] Журналирование расчётов
+git bisect good eea09fbd1a122a9486374c88d4f6d1515f91d014
+# bad: [af1ac4b8383ebcc0dd621b9be60975adf8604a46] Настройки выгрузки
+git bisect bad af1ac4b8383ebcc0dd621b9be60975adf8604a46
+# bad: [08e2e2b7f1ea6de7d771cd5058ff56ceb41c5485] Документация: уточнено описание модуля
+git bisect bad 08e2e2b7f1ea6de7d771cd5058ff56ceb41c5485
+# bad: [b463c084348572c6da8b2b4e6801e001418e6be2] Добавлена функция формата суммы
+git bisect bad b463c084348572c6da8b2b4e6801e001418e6be2
+# bad: [330603d5a49be3d0b8ca016d429110ff8bef3e83] Журналирование расчётов
+git bisect bad 330603d5a49be3d0b8ca016d429110ff8bef3e83
+# first 'bad' commit: [330603d5a49be3d0b8ca016d429110ff8bef3e83] Журналирование расчётов
