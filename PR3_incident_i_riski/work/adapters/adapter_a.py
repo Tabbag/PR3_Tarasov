@@ -1,15 +1,46 @@
-"""Модуль адаптации филиала A. Приведите выгрузку work/inbox/branch_a.csv к единому формату.
+import csv
+import io
+from datetime import datetime
+from decimal import Decimal
 
-Единый формат записи (ровно эти поля и типы):
-  {"date": "ГГГГ-ММ-ДД", "receipt": str, "sku": str, "qty": int, "sum_kop": int, "branch": "a"}
-sum_kop - сумма строки (цена x количество) в копейках; без вычислений в float.
-Испорченная строка (неверная дата, нечисловое количество, отрицательная цена или сумма) не должна
-останавливать разбор: добавьте в errors строку с номером чека и причиной.
-"""
 FILE = "branch_a.csv"
 
 
 def convert(text):
     records, errors = [], []
-    raise NotImplementedError("модуль адаптации A ещё не написан")
+
+    reader = csv.DictReader(
+        io.StringIO(text.lstrip("\ufeff")),
+        delimiter=";"
+    )
+
+    for row in reader:
+        receipt = row.get("чек", "?")
+
+        try:
+            date = datetime.strptime(
+                row["дата"], "%d.%m.%Y"
+            ).date().isoformat()
+
+            qty = int(row["количество"])
+            price = Decimal(row["цена"].replace(",", "."))
+
+            if price < 0:
+                raise ValueError("Отрицательная цена")
+
+            if qty <= 0:
+                raise ValueError("Неверное количество")
+
+            records.append({
+                "date": date,
+                "receipt": receipt,
+                "sku": row["артикул"],
+                "qty": qty,
+                "sum_kop": int(price * qty * 100),
+                "branch": "a"
+            })
+
+        except Exception as error:
+            errors.append(f"{receipt}: {error}")
+
     return records, errors
