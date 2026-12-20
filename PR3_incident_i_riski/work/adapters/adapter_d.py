@@ -1,15 +1,40 @@
-"""Модуль адаптации филиала D. Приведите выгрузку work/inbox/branch_d.txt к единому формату.
+from datetime import datetime
+from decimal import Decimal
 
-Единый формат записи (ровно эти поля и типы):
-  {"date": "ГГГГ-ММ-ДД", "receipt": str, "sku": str, "qty": int, "sum_kop": int, "branch": "d"}
-sum_kop - сумма строки (цена x количество) в копейках; без вычислений в float.
-Испорченная строка (неверная дата, нечисловое количество, отрицательная цена или сумма) не должна
-останавливать разбор: добавьте в errors строку с номером чека и причиной.
-"""
 FILE = "branch_d.txt"
-
 
 def convert(text):
     records, errors = [], []
-    raise NotImplementedError("модуль адаптации D ещё не написан")
+
+    for line in text.splitlines():
+        if not line.strip():
+            continue
+
+        receipt = "?"
+
+        try:
+            row = dict(part.split("=", 1) for part in line.split("|"))
+            receipt = row["N"]
+            date = datetime.strptime(row["D"], "%d/%m/%Y").date().isoformat()
+            qty = int(row["CNT"])
+            total = Decimal(row["SUM"].replace(",", "."))
+
+            if total < 0:
+                raise ValueError("Отрицательная сумма")
+
+            if qty <= 0:
+                raise ValueError("Неверное количество")
+
+            records.append({
+                "date": date,
+                "receipt": receipt,
+                "sku": row["ART"],
+                "qty": qty,
+                "sum_kop": int(total * 100),
+                "branch": "d"
+            })
+
+        except Exception as error:
+            errors.append(f"{receipt}: {error}")
+
     return records, errors
